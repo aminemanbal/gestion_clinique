@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(pip --version)",
+      "Bash(pip install *)",
+      "Bash(python manage.py startapp users)",
+      "Bash(python manage.py startapp patients)",
+      "Bash(python manage.py startapp medecins)",
+      "Bash(python manage.py startapp rendezvous)",
+      "Bash(python manage.py startapp consultations)",
+      "Bash(python manage.py makemigrations)",
+      "Bash(python manage.py migrate)",
+      "Bash(python seed_data.py)",
+      "Bash(python manage.py check)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(npm run *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
